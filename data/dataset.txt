@@ -1,0 +1,19 @@
+Load balancers distribute incoming network traffic across multiple servers to ensure high availability and reliability. They help systems handle peak loads efficiently.
+
+Caching improves application performance by storing frequently accessed data in memory. This reduces database load and decreases response times.
+
+Microservices architecture divides applications into small independent services. Each service can scale individually based on traffic demands.
+
+Database replication creates copies of databases across multiple servers. This improves fault tolerance and supports disaster recovery.
+
+API gateways manage authentication, rate limiting, and routing for client requests. They act as a single entry point for distributed systems.
+
+Horizontal scaling increases system capacity by adding more servers instead of upgrading existing hardware. It is commonly used in cloud-native applications.
+
+Message queues enable asynchronous communication between services. They improve reliability and help process spikes in workload efficiently.
+
+Content Delivery Networks distribute static assets across geographically distributed servers. This reduces latency for users worldwide.
+
+Monitoring systems track application performance, server health, and error rates in real time. Alerts help engineers respond quickly to failures.
+
+Container orchestration platforms like Kubernetes automate deployment, scaling, and management of containerized applications.
